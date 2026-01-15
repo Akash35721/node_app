@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# Azure
+.azure/
